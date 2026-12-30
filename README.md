@@ -1,0 +1,1 @@
+Reads an OpenAPI JSON document from a clipboard pipe, tallies HTTP methods per path, and renders a line-buffered minimal ASCII bar chart.
