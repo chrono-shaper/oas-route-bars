@@ -1,0 +1,6 @@
+.pytest_cache/
+target/
+*.swp
+node_modules/
+dist/
+.DS_Store
